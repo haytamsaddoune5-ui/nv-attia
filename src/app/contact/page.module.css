@@ -1,0 +1,258 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.contentWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.infoCard {
+    background-color: var(--color-white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.label {
+    font-weight: 600;
+    min-width: 80px;
+    color: var(--color-primary);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.formGroup label {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.input,
+.textarea {
+    padding: 0.8rem;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submitBtn {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.submitBtn:hover {
+    background-color: var(--color-accent);
+}
+
+/* Instagram Section Styles */
+.instagramSection {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.instagramTitle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.instagramCard {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: linear-gradient(135deg,
+            rgba(131, 58, 180, 0.08) 0%,
+            rgba(193, 53, 132, 0.08) 50%,
+            rgba(225, 48, 108, 0.08) 100%);
+    border: 1px solid rgba(193, 53, 132, 0.2);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.instagramCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg,
+            rgba(131, 58, 180, 0.15) 0%,
+            rgba(193, 53, 132, 0.15) 50%,
+            rgba(225, 48, 108, 0.15) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.instagramCard:hover::before {
+    opacity: 1;
+}
+
+.instagramCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(193, 53, 132, 0.2);
+    border-color: rgba(193, 53, 132, 0.4);
+}
+
+.instagramIconWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg,
+            #833ab4 0%,
+            #c13584 50%,
+            #e1306c 75%,
+            #fd1d1d 100%);
+    border-radius: 10px;
+    color: white;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.instagramContent {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    position: relative;
+    z-index: 1;
+}
+
+.instagramHandle {
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+}
+
+.instagramCta {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #666666;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.instagramCtaArabic {
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Cairo', sans-serif;
+    direction: rtl;
+    color: #888888;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .contentWrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Arabic Translation Styles */
+.arabic {
+    display: block;
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Cairo', sans-serif;
+    direction: rtl;
+    font-size: 0.85em;
+    margin-top: 0.5rem;
+    opacity: 0.85;
+    font-weight: 400;
+    color: inherit;
+}
+
+.title .arabic {
+    font-size: 0.5em;
+    margin-top: 0.5rem;
+}
+
+.header p .arabic {
+    font-size: 0.9em;
+    margin-top: 0.25rem;
+}
+
+.arabicLabel {
+    display: block;
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Cairo', sans-serif;
+    direction: rtl;
+    font-size: 0.85em;
+    margin-top: 0.15rem;
+    opacity: 0.8;
+    font-weight: 500;
+}
+
+.instagramTitle .arabicLabel {
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.9em;
+}
+
+.arabicSmall {
+    display: block;
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Cairo', sans-serif;
+    direction: rtl;
+    font-size: 0.85em;
+    margin-top: 0.25rem;
+    opacity: 0.85;
+}
+
+.arabicBtn {
+    display: block;
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Cairo', sans-serif;
+    direction: rtl;
+    font-size: 0.75em;
+    margin-top: 0.25rem;
+    opacity: 0.9;
+}
